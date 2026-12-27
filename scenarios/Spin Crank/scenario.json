@@ -1,0 +1,229 @@
+{
+  "name": "Spin Crank",
+  "backend": "adb",
+  "interval": 0.0,
+  "max_runs": 0,
+  "max_seconds": 0.0,
+  "freeze_on": false,
+  "freeze_interval": 1.0,
+  "freeze_checks": 60,
+  "events": [
+    {
+      "name": "Spin Crank",
+      "enabled": true,
+      "condition": "present",
+      "image": "5101140e.png",
+      "threshold": 0.96,
+      "region": null,
+      "cooldown": 0.5,
+      "cooldown_on": false,
+      "search": "location",
+      "location": [
+        221,
+        538,
+        109,
+        104
+      ],
+      "fuzz": 0,
+      "actions": [
+        {
+          "type": "swipe",
+          "x1": 269,
+          "y1": 483,
+          "x2": 273,
+          "y2": 692,
+          "ms": 300,
+          "arc": 100
+        },
+        {
+          "type": "swipe",
+          "x1": 273,
+          "y1": 692,
+          "x2": 267,
+          "y2": 478,
+          "ms": 300,
+          "arc": 100
+        },
+        {
+          "type": "swipe",
+          "x1": 269,
+          "y1": 483,
+          "x2": 273,
+          "y2": 692,
+          "ms": 300,
+          "arc": 100
+        },
+        {
+          "type": "swipe",
+          "x1": 273,
+          "y1": 692,
+          "x2": 267,
+          "y2": 478,
+          "ms": 300,
+          "arc": 100
+        }
+      ]
+    },
+    {
+      "name": "Yokai Capsule OK",
+      "enabled": true,
+      "condition": "present",
+      "image": "a91fe670.png",
+      "threshold": 0.96,
+      "region": null,
+      "cooldown": 0.5,
+      "cooldown_on": true,
+      "search": "location",
+      "location": [
+        229,
+        762,
+        74,
+        47
+      ],
+      "fuzz": 10,
+      "actions": [
+        {
+          "type": "tap_match"
+        }
+      ]
+    },
+    {
+      "name": "Skip Dialogue",
+      "enabled": true,
+      "condition": "present",
+      "image": "93c17197.png",
+      "threshold": 0.95,
+      "region": null,
+      "cooldown": 0.5,
+      "cooldown_on": false,
+      "search": "location",
+      "location": [
+        477,
+        595,
+        38,
+        42
+      ],
+      "fuzz": 0,
+      "actions": [
+        {
+          "type": "tap_match"
+        }
+      ]
+    },
+    {
+      "name": "Spend Coin",
+      "enabled": true,
+      "condition": "present",
+      "image": "1dc86d77.png",
+      "threshold": 0.96,
+      "region": null,
+      "cooldown": 0.5,
+      "cooldown_on": false,
+      "search": "location",
+      "location": [
+        358,
+        854,
+        123,
+        56
+      ],
+      "fuzz": 10,
+      "actions": [
+        {
+          "type": "tap_match"
+        }
+      ]
+    },
+    {
+      "name": "Go To Coins",
+      "enabled": true,
+      "condition": "present",
+      "image": "6de242dc.png",
+      "threshold": 0.96,
+      "region": null,
+      "cooldown": 0.5,
+      "cooldown_on": false,
+      "search": "location",
+      "location": [
+        150,
+        533,
+        228,
+        61
+      ],
+      "fuzz": 10,
+      "actions": [
+        {
+          "type": "tap_match"
+        }
+      ]
+    },
+    {
+      "name": "Select Multi",
+      "enabled": true,
+      "condition": "present",
+      "image": "17215277.png",
+      "threshold": 0.96,
+      "region": null,
+      "cooldown": 0.5,
+      "cooldown_on": false,
+      "search": "location",
+      "location": [
+        345,
+        581,
+        124,
+        46
+      ],
+      "fuzz": 35,
+      "actions": [
+        {
+          "type": "tap_match"
+        }
+      ]
+    },
+    {
+      "name": "Multi Capsule",
+      "enabled": true,
+      "condition": "present",
+      "image": "0e9a61ff.png",
+      "threshold": 0.96,
+      "region": null,
+      "cooldown": 0.5,
+      "cooldown_on": false,
+      "search": "location",
+      "location": [
+        364,
+        27,
+        143,
+        50
+      ],
+      "fuzz": 22,
+      "actions": [
+        {
+          "type": "tap_match"
+        }
+      ]
+    },
+    {
+      "name": "Press OK",
+      "enabled": true,
+      "condition": "present",
+      "image": "07c8bd02.png",
+      "threshold": 0.96,
+      "region": null,
+      "cooldown": 0.5,
+      "cooldown_on": false,
+      "search": "screen",
+      "location": [
+        233,
+        858,
+        69,
+        43
+      ],
+      "fuzz": 34,
+      "actions": [
+        {
+          "type": "tap_match"
+        }
+      ]
+    }
+  ]
+}

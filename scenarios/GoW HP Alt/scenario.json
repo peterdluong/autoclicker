@@ -1,0 +1,754 @@
+{
+  "name": "GoW HP Alt",
+  "backend": "adb",
+  "interval": 0.0,
+  "max_runs": 0,
+  "max_seconds": 0.0,
+  "freeze_on": false,
+  "freeze_interval": 1.0,
+  "freeze_checks": 60,
+  "events": [
+    {
+      "name": "[GoW] Event Notification",
+      "enabled": true,
+      "condition": "present",
+      "image": "d17cd339.png",
+      "threshold": 0.99,
+      "region": null,
+      "cooldown": 1.0,
+      "cooldown_on": true,
+      "search": "location",
+      "location": [
+        504,
+        639,
+        33,
+        25
+      ],
+      "fuzz": 50,
+      "actions": [
+        {
+          "type": "tap",
+          "x": 446,
+          "y": 677
+        }
+      ]
+    },
+    {
+      "name": "[GoW] Event Friend Help",
+      "enabled": true,
+      "condition": "present",
+      "image": "91a4642c.png",
+      "threshold": 0.99,
+      "region": null,
+      "cooldown": 1.0,
+      "cooldown_on": true,
+      "search": "location",
+      "location": [
+        225,
+        639,
+        39,
+        38
+      ],
+      "fuzz": 50,
+      "actions": [
+        {
+          "type": "tap",
+          "x": 144,
+          "y": 710
+        }
+      ]
+    },
+    {
+      "name": "[GoW] Event Friend Help Send",
+      "enabled": true,
+      "condition": "present",
+      "image": "0fbc3a12.png",
+      "threshold": 0.99,
+      "region": null,
+      "cooldown": 1.0,
+      "cooldown_on": true,
+      "search": "location",
+      "location": [
+        364,
+        308,
+        113,
+        59
+      ],
+      "fuzz": 20,
+      "actions": [
+        {
+          "type": "tap_match"
+        }
+      ]
+    },
+    {
+      "name": "[GoW] Event Friend Help Reward",
+      "enabled": true,
+      "condition": "present",
+      "image": "4f25ab9e.png",
+      "threshold": 0.99,
+      "region": null,
+      "cooldown": 0.5,
+      "cooldown_on": true,
+      "search": "location",
+      "location": [
+        190,
+        195,
+        171,
+        75
+      ],
+      "fuzz": 28,
+      "actions": [
+        {
+          "type": "tap",
+          "x": 266,
+          "y": 240
+        }
+      ]
+    },
+    {
+      "name": "[GoW] Event Friend Help Send Confirm",
+      "enabled": true,
+      "condition": "present",
+      "image": "b99a5416.png",
+      "threshold": 0.99,
+      "region": null,
+      "cooldown": 1.0,
+      "cooldown_on": true,
+      "search": "location",
+      "location": [
+        129,
+        315,
+        286,
+        76
+      ],
+      "fuzz": 35,
+      "actions": [
+        {
+          "type": "tap",
+          "x": 391,
+          "y": 563
+        }
+      ]
+    },
+    {
+      "name": "[GoW] Event Friend Help Claim",
+      "enabled": true,
+      "condition": "present",
+      "image": "8314938d.png",
+      "threshold": 0.99,
+      "region": [
+        14,
+        182,
+        509,
+        545
+      ],
+      "cooldown": 1.0,
+      "cooldown_on": true,
+      "search": "area",
+      "location": [
+        367,
+        311,
+        108,
+        54
+      ],
+      "fuzz": 20,
+      "actions": [
+        {
+          "type": "tap_match"
+        }
+      ]
+    },
+    {
+      "name": "[GoW] Event Friend Help No Rewards",
+      "enabled": true,
+      "condition": "present",
+      "image": "2a4b7ebb.png",
+      "threshold": 0.99,
+      "region": null,
+      "cooldown": 1.0,
+      "cooldown_on": true,
+      "search": "location",
+      "location": [
+        47,
+        434,
+        447,
+        74
+      ],
+      "fuzz": 36,
+      "actions": [
+        {
+          "type": "tap",
+          "x": 263,
+          "y": 886
+        }
+      ]
+    },
+    {
+      "name": "[GoW] Event Microphone",
+      "enabled": true,
+      "condition": "present",
+      "image": "609d6e93.png",
+      "threshold": 0.99,
+      "region": null,
+      "cooldown": 1.0,
+      "cooldown_on": true,
+      "search": "location",
+      "location": [
+        447,
+        639,
+        41,
+        38
+      ],
+      "fuzz": 59,
+      "actions": [
+        {
+          "type": "tap",
+          "x": 381,
+          "y": 715
+        }
+      ]
+    },
+    {
+      "name": "[GoW] Event Microphone Go Back",
+      "enabled": true,
+      "condition": "present",
+      "image": "20da7c0a.png",
+      "threshold": 0.99,
+      "region": null,
+      "cooldown": 1.0,
+      "cooldown_on": true,
+      "search": "location",
+      "location": [
+        224,
+        109,
+        95,
+        54
+      ],
+      "fuzz": 20,
+      "actions": [
+        {
+          "type": "tap",
+          "x": 266,
+          "y": 886
+        },
+        {
+          "type": "wait_random",
+          "min": 1.0,
+          "max": 1.5
+        },
+        {
+          "type": "tap",
+          "x": 69,
+          "y": 892
+        }
+      ]
+    },
+    {
+      "name": "[GoW] Event Friend Help Send Go Back",
+      "enabled": true,
+      "condition": "present",
+      "image": "7818de66.png",
+      "threshold": 0.99,
+      "region": null,
+      "cooldown": 1.0,
+      "cooldown_on": true,
+      "search": "location",
+      "location": [
+        310,
+        195,
+        164,
+        134
+      ],
+      "fuzz": 20,
+      "actions": [
+        {
+          "type": "tap",
+          "x": 261,
+          "y": 886
+        },
+        {
+          "type": "wait_random",
+          "min": 1.0,
+          "max": 1.5
+        },
+        {
+          "type": "tap",
+          "x": 69,
+          "y": 892
+        }
+      ]
+    },
+    {
+      "name": "[GoW] Event Go Back",
+      "enabled": true,
+      "condition": "present",
+      "image": "ff6bb073.png",
+      "threshold": 0.99,
+      "region": null,
+      "cooldown": 1.0,
+      "cooldown_on": true,
+      "search": "location",
+      "location": [
+        43,
+        639,
+        452,
+        154
+      ],
+      "fuzz": 20,
+      "actions": [
+        {
+          "type": "tap",
+          "x": 261,
+          "y": 886
+        },
+        {
+          "type": "wait_random",
+          "min": 1.0,
+          "max": 1.5
+        },
+        {
+          "type": "tap",
+          "x": 69,
+          "y": 892
+        }
+      ]
+    },
+    {
+      "name": "[GoW] Go to Home Screen",
+      "enabled": true,
+      "condition": "present",
+      "image": "f595290b.png",
+      "threshold": 0.96,
+      "region": [
+        6,
+        263,
+        530,
+        514
+      ],
+      "cooldown": 0.5,
+      "cooldown_on": false,
+      "search": "area",
+      "location": [
+        65,
+        321,
+        111,
+        105
+      ],
+      "fuzz": 38,
+      "actions": [
+        {
+          "type": "tap_match"
+        },
+        {
+          "type": "wait",
+          "seconds": 1.0
+        },
+        {
+          "type": "tap",
+          "x": 391,
+          "y": 562
+        }
+      ]
+    },
+    {
+      "name": "[GoW] Swipe Right Yo Pad",
+      "enabled": true,
+      "condition": "present",
+      "image": "611d1675.png",
+      "threshold": 0.96,
+      "region": null,
+      "cooldown": 0.5,
+      "cooldown_on": false,
+      "search": "location",
+      "location": [
+        32,
+        78,
+        95,
+        29
+      ],
+      "fuzz": 0,
+      "actions": [
+        {
+          "type": "swipe",
+          "x1": 442,
+          "y1": 553,
+          "x2": 114,
+          "y2": 554,
+          "ms": 800
+        }
+      ]
+    },
+    {
+      "name": "[App-Startup] Open App",
+      "enabled": true,
+      "condition": "present",
+      "image": "419c3154.png",
+      "threshold": 0.99,
+      "region": null,
+      "cooldown": 0.0,
+      "cooldown_on": false,
+      "search": "location",
+      "location": [
+        236,
+        633,
+        70,
+        27
+      ],
+      "fuzz": 0,
+      "actions": [
+        {
+          "type": "tap",
+          "x": 270,
+          "y": 594
+        }
+      ]
+    },
+    {
+      "name": "[App-Startup] Start Menu",
+      "enabled": true,
+      "condition": "present",
+      "image": "af01a86f.png",
+      "threshold": 0.96,
+      "region": [
+        89,
+        170,
+        373,
+        252
+      ],
+      "cooldown": 0.5,
+      "cooldown_on": false,
+      "search": "location",
+      "location": [
+        116,
+        215,
+        311,
+        164
+      ],
+      "fuzz": 0,
+      "actions": [
+        {
+          "type": "tap_match"
+        },
+        {
+          "type": "wait",
+          "seconds": 0.3
+        },
+        {
+          "type": "tap_match"
+        },
+        {
+          "type": "wait",
+          "seconds": 0.3
+        },
+        {
+          "type": "tap_match"
+        },
+        {
+          "type": "wait",
+          "seconds": 0.3
+        },
+        {
+          "type": "tap_match"
+        },
+        {
+          "type": "wait",
+          "seconds": 0.3
+        },
+        {
+          "type": "tap_match"
+        },
+        {
+          "type": "wait",
+          "seconds": 0.3
+        },
+        {
+          "type": "tap_match"
+        },
+        {
+          "type": "wait",
+          "seconds": 0.3
+        },
+        {
+          "type": "tap_match"
+        }
+      ]
+    },
+    {
+      "name": "[App-Startup] Press Home Screen Start",
+      "enabled": true,
+      "condition": "present",
+      "image": "2492971a.png",
+      "threshold": 0.98,
+      "region": null,
+      "cooldown": 0.0,
+      "cooldown_on": false,
+      "search": "location",
+      "location": [
+        137,
+        817,
+        79,
+        47
+      ],
+      "fuzz": 0,
+      "actions": [
+        {
+          "type": "tap_match"
+        }
+      ]
+    },
+    {
+      "name": "[App-Startup] Enter Profile",
+      "enabled": true,
+      "condition": "present",
+      "image": "fdbd649c.png",
+      "threshold": 0.92,
+      "region": null,
+      "cooldown": 0.0,
+      "cooldown_on": false,
+      "search": "location",
+      "location": [
+        319,
+        850,
+        150,
+        71
+      ],
+      "fuzz": 25,
+      "actions": [
+        {
+          "type": "tap",
+          "x": 279,
+          "y": 625
+        },
+        {
+          "type": "wait",
+          "seconds": 0.5
+        },
+        {
+          "type": "tap",
+          "x": 279,
+          "y": 625
+        },
+        {
+          "type": "wait_random",
+          "min": 0.5,
+          "max": 1.0
+        },
+        {
+          "type": "tap_match"
+        }
+      ]
+    },
+    {
+      "name": "[App-Startup] News Click Don' t Show",
+      "enabled": true,
+      "condition": "present",
+      "image": "90955df0.png",
+      "threshold": 0.99,
+      "region": null,
+      "cooldown": 0.5,
+      "cooldown_on": true,
+      "search": "location",
+      "location": [
+        243,
+        737,
+        275,
+        69
+      ],
+      "fuzz": 10,
+      "actions": [
+        {
+          "type": "tap",
+          "x": 275,
+          "y": 772
+        }
+      ]
+    },
+    {
+      "name": "[App-Startup] News Click Exit",
+      "enabled": true,
+      "condition": "present",
+      "image": "63398c07.png",
+      "threshold": 0.99,
+      "region": null,
+      "cooldown": 0.5,
+      "cooldown_on": true,
+      "search": "location",
+      "location": [
+        247,
+        741,
+        60,
+        58
+      ],
+      "fuzz": 25,
+      "actions": [
+        {
+          "type": "tap",
+          "x": 265,
+          "y": 888
+        }
+      ]
+    },
+    {
+      "name": "[App-Startup] Daily Stamp OK",
+      "enabled": true,
+      "condition": "present",
+      "image": "ba9760a6.png",
+      "threshold": 0.99,
+      "region": null,
+      "cooldown": 1.0,
+      "cooldown_on": true,
+      "search": "screen",
+      "location": null,
+      "fuzz": 0,
+      "actions": [
+        {
+          "type": "tap_match"
+        }
+      ]
+    },
+    {
+      "name": "[App-Startup] Daily Stamp OK 2",
+      "enabled": true,
+      "condition": "present",
+      "image": "55216a50.png",
+      "threshold": 0.99,
+      "region": null,
+      "cooldown": 1.0,
+      "cooldown_on": true,
+      "search": "screen",
+      "location": null,
+      "fuzz": 10,
+      "actions": [
+        {
+          "type": "tap_match"
+        }
+      ]
+    },
+    {
+      "name": "[Misc] Go Back",
+      "enabled": true,
+      "condition": "present",
+      "image": "08270ae2.png",
+      "threshold": 0.96,
+      "region": null,
+      "cooldown": 0.5,
+      "cooldown_on": true,
+      "search": "location",
+      "location": [
+        358,
+        102,
+        72,
+        59
+      ],
+      "fuzz": 33,
+      "actions": [
+        {
+          "type": "tap",
+          "x": 269,
+          "y": 885
+        }
+      ]
+    },
+    {
+      "name": "[Misc] Go Back 2",
+      "enabled": true,
+      "condition": "present",
+      "image": "bb3f698f.png",
+      "threshold": 0.96,
+      "region": null,
+      "cooldown": 0.5,
+      "cooldown_on": true,
+      "search": "location",
+      "location": [
+        80,
+        106,
+        72,
+        59
+      ],
+      "fuzz": 33,
+      "actions": [
+        {
+          "type": "tap",
+          "x": 269,
+          "y": 885
+        }
+      ]
+    },
+    {
+      "name": "[Misc] Go Back 3",
+      "enabled": true,
+      "condition": "present",
+      "image": "5a7e5615.png",
+      "threshold": 0.96,
+      "region": null,
+      "cooldown": 0.5,
+      "cooldown_on": true,
+      "search": "location",
+      "location": [
+        38,
+        109,
+        114,
+        110
+      ],
+      "fuzz": 33,
+      "actions": [
+        {
+          "type": "tap",
+          "x": 108,
+          "y": 885
+        }
+      ]
+    },
+    {
+      "name": "[Misc] Accept Gift",
+      "enabled": true,
+      "condition": "present",
+      "image": "7097f9ba.png",
+      "threshold": 0.96,
+      "region": null,
+      "cooldown": 0.5,
+      "cooldown_on": false,
+      "search": "location",
+      "location": [
+        83,
+        107,
+        72,
+        59
+      ],
+      "fuzz": 33,
+      "actions": [
+        {
+          "type": "tap",
+          "x": 391,
+          "y": 563
+        }
+      ]
+    },
+    {
+      "name": "[Temp] Enter GoW Event Menu",
+      "enabled": true,
+      "condition": "present",
+      "image": "457518cb.png",
+      "threshold": 0.96,
+      "region": null,
+      "cooldown": 1.0,
+      "cooldown_on": true,
+      "search": "location",
+      "location": [
+        436,
+        788,
+        71,
+        73
+      ],
+      "fuzz": 64,
+      "actions": [
+        {
+          "type": "tap",
+          "x": 451,
+          "y": 677
+        }
+      ]
+    }
+  ]
+}

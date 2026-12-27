@@ -1,0 +1,1599 @@
+{
+  "name": "Puni Puni Test",
+  "backend": "adb",
+  "interval": 0.0,
+  "max_runs": 0,
+  "max_seconds": 0.0,
+  "freeze_on": true,
+  "freeze_interval": 10.0,
+  "freeze_checks": 6,
+  "events": [
+    {
+      "name": "[Battle] G Soult",
+      "enabled": false,
+      "condition": "present",
+      "image": "e28e7ae2.png",
+      "threshold": 0.96,
+      "region": [
+        3,
+        222,
+        532,
+        97
+      ],
+      "cooldown": 0.5,
+      "cooldown_on": false,
+      "search": "area",
+      "location": [
+        217,
+        230,
+        89,
+        22
+      ],
+      "fuzz": 36,
+      "actions": [
+        {
+          "type": "tap_match",
+          "dx": -1,
+          "dy": 44
+        }
+      ]
+    },
+    {
+      "name": "[Battle] Pop Punis",
+      "enabled": false,
+      "condition": "present",
+      "image": "9106236f.png",
+      "threshold": 0.99,
+      "region": null,
+      "cooldown": 0.5,
+      "cooldown_on": false,
+      "search": "location",
+      "location": [
+        32,
+        14,
+        52,
+        34
+      ],
+      "fuzz": 60,
+      "actions": [
+        {
+          "type": "tap",
+          "x": 63,
+          "y": 641
+        },
+        {
+          "type": "tap",
+          "x": 219,
+          "y": 681
+        },
+        {
+          "type": "tap",
+          "x": 198,
+          "y": 821
+        },
+        {
+          "type": "tap",
+          "x": 288,
+          "y": 561
+        },
+        {
+          "type": "tap",
+          "x": 480,
+          "y": 642
+        },
+        {
+          "type": "tap",
+          "x": 244,
+          "y": 472
+        },
+        {
+          "type": "tap",
+          "x": 330,
+          "y": 814
+        },
+        {
+          "type": "tap",
+          "x": 121,
+          "y": 760
+        },
+        {
+          "type": "tap",
+          "x": 394,
+          "y": 549
+        },
+        {
+          "type": "tap",
+          "x": 115,
+          "y": 553
+        },
+        {
+          "type": "tap",
+          "x": 394,
+          "y": 706
+        }
+      ]
+    },
+    {
+      "name": "[Battle] Pop Punis, Soult",
+      "enabled": false,
+      "condition": "present",
+      "image": "9106236f.png",
+      "threshold": 0.99,
+      "region": null,
+      "cooldown": 0.5,
+      "cooldown_on": false,
+      "search": "location",
+      "location": [
+        32,
+        14,
+        52,
+        34
+      ],
+      "fuzz": 20,
+      "actions": [
+        {
+          "type": "tap",
+          "x": 95,
+          "y": 624
+        },
+        {
+          "type": "tap",
+          "x": 264,
+          "y": 657
+        },
+        {
+          "type": "tap",
+          "x": 233,
+          "y": 777
+        },
+        {
+          "type": "tap",
+          "x": 335,
+          "y": 527
+        },
+        {
+          "type": "tap",
+          "x": 422,
+          "y": 746
+        },
+        {
+          "type": "tap",
+          "x": 217,
+          "y": 452
+        },
+        {
+          "type": "tap",
+          "x": 319,
+          "y": 877
+        },
+        {
+          "type": "tap",
+          "x": 144,
+          "y": 779
+        },
+        {
+          "type": "tap",
+          "x": 53,
+          "y": 317
+        },
+        {
+          "type": "tap",
+          "x": 160,
+          "y": 291
+        },
+        {
+          "type": "tap",
+          "x": 259,
+          "y": 282
+        },
+        {
+          "type": "tap",
+          "x": 372,
+          "y": 297
+        },
+        {
+          "type": "tap",
+          "x": 477,
+          "y": 324
+        }
+      ]
+    },
+    {
+      "name": "[Battle] Swipe Punis",
+      "enabled": false,
+      "condition": "present",
+      "image": "9106236f.png",
+      "threshold": 0.99,
+      "region": null,
+      "cooldown": 0.5,
+      "cooldown_on": false,
+      "search": "location",
+      "location": [
+        32,
+        14,
+        52,
+        34
+      ],
+      "fuzz": 20,
+      "actions": [
+        {
+          "type": "swipe",
+          "x1": 393,
+          "y1": 851,
+          "x2": 190,
+          "y2": 838,
+          "ms": 36,
+          "arc": 0
+        },
+        {
+          "type": "swipe",
+          "x1": 57,
+          "y1": 752,
+          "x2": 104,
+          "y2": 545,
+          "ms": 48,
+          "arc": 0
+        },
+        {
+          "type": "swipe",
+          "x1": 78,
+          "y1": 628,
+          "x2": 210,
+          "y2": 752,
+          "ms": 39,
+          "arc": 0
+        },
+        {
+          "type": "swipe",
+          "x1": 443,
+          "y1": 633,
+          "x2": 343,
+          "y2": 763,
+          "ms": 54,
+          "arc": 0
+        },
+        {
+          "type": "swipe",
+          "x1": 450,
+          "y1": 528,
+          "x2": 509,
+          "y2": 707,
+          "ms": 42,
+          "arc": 0
+        },
+        {
+          "type": "swipe",
+          "x1": 209,
+          "y1": 538,
+          "x2": 350,
+          "y2": 604,
+          "ms": 48,
+          "arc": 0
+        },
+        {
+          "type": "swipe",
+          "x1": 220,
+          "y1": 619,
+          "x2": 296,
+          "y2": 746,
+          "ms": 51
+        },
+        {
+          "type": "swipe",
+          "x1": 318,
+          "y1": 637,
+          "x2": 314,
+          "y2": 780,
+          "ms": 50
+        },
+        {
+          "type": "swipe",
+          "x1": 102,
+          "y1": 797,
+          "x2": 235,
+          "y2": 784,
+          "ms": 38
+        }
+      ]
+    },
+    {
+      "name": "[Battle] Swipe & Pop Punis",
+      "enabled": false,
+      "condition": "present",
+      "image": "9106236f.png",
+      "threshold": 0.99,
+      "region": null,
+      "cooldown": 0.5,
+      "cooldown_on": false,
+      "search": "location",
+      "location": [
+        32,
+        14,
+        52,
+        34
+      ],
+      "fuzz": 49,
+      "actions": [
+        {
+          "type": "tap",
+          "x": 95,
+          "y": 624
+        },
+        {
+          "type": "swipe",
+          "x1": 393,
+          "y1": 851,
+          "x2": 190,
+          "y2": 838,
+          "ms": 35,
+          "arc": 0
+        },
+        {
+          "type": "tap",
+          "x": 264,
+          "y": 657
+        },
+        {
+          "type": "swipe",
+          "x1": 57,
+          "y1": 752,
+          "x2": 104,
+          "y2": 545,
+          "ms": 42,
+          "arc": -1
+        },
+        {
+          "type": "tap",
+          "x": 233,
+          "y": 777
+        },
+        {
+          "type": "swipe",
+          "x1": 78,
+          "y1": 628,
+          "x2": 210,
+          "y2": 752,
+          "ms": 46,
+          "arc": 3
+        },
+        {
+          "type": "tap",
+          "x": 335,
+          "y": 527
+        },
+        {
+          "type": "swipe",
+          "x1": 443,
+          "y1": 633,
+          "x2": 343,
+          "y2": 763,
+          "ms": 29,
+          "arc": -4
+        },
+        {
+          "type": "tap",
+          "x": 422,
+          "y": 746
+        },
+        {
+          "type": "tap",
+          "x": 217,
+          "y": 452
+        },
+        {
+          "type": "swipe",
+          "x1": 450,
+          "y1": 528,
+          "x2": 509,
+          "y2": 707,
+          "ms": 37,
+          "arc": -3
+        },
+        {
+          "type": "tap",
+          "x": 319,
+          "y": 877
+        },
+        {
+          "type": "tap",
+          "x": 144,
+          "y": 779
+        },
+        {
+          "type": "swipe",
+          "x1": 209,
+          "y1": 538,
+          "x2": 350,
+          "y2": 604,
+          "ms": 41,
+          "arc": 7
+        }
+      ]
+    },
+    {
+      "name": "[Battle] Swipe & Pop Punis, Soult",
+      "enabled": true,
+      "condition": "present",
+      "image": "9106236f.png",
+      "threshold": 0.99,
+      "region": null,
+      "cooldown": 0.5,
+      "cooldown_on": false,
+      "search": "location",
+      "location": [
+        32,
+        14,
+        52,
+        34
+      ],
+      "fuzz": 42,
+      "actions": [
+        {
+          "type": "tap",
+          "x": 95,
+          "y": 624
+        },
+        {
+          "type": "swipe",
+          "x1": 393,
+          "y1": 851,
+          "x2": 190,
+          "y2": 838,
+          "ms": 50
+        },
+        {
+          "type": "tap",
+          "x": 264,
+          "y": 657
+        },
+        {
+          "type": "swipe",
+          "x1": 57,
+          "y1": 752,
+          "x2": 104,
+          "y2": 545,
+          "ms": 50
+        },
+        {
+          "type": "tap",
+          "x": 233,
+          "y": 777
+        },
+        {
+          "type": "swipe",
+          "x1": 78,
+          "y1": 628,
+          "x2": 210,
+          "y2": 752,
+          "ms": 50
+        },
+        {
+          "type": "tap",
+          "x": 335,
+          "y": 527
+        },
+        {
+          "type": "swipe",
+          "x1": 443,
+          "y1": 633,
+          "x2": 343,
+          "y2": 763,
+          "ms": 50
+        },
+        {
+          "type": "tap",
+          "x": 422,
+          "y": 746
+        },
+        {
+          "type": "tap",
+          "x": 217,
+          "y": 452
+        },
+        {
+          "type": "swipe",
+          "x1": 450,
+          "y1": 528,
+          "x2": 509,
+          "y2": 707,
+          "ms": 50
+        },
+        {
+          "type": "tap",
+          "x": 319,
+          "y": 877
+        },
+        {
+          "type": "tap",
+          "x": 144,
+          "y": 779
+        },
+        {
+          "type": "swipe",
+          "x1": 209,
+          "y1": 538,
+          "x2": 350,
+          "y2": 604,
+          "ms": 50,
+          "arc": 0
+        },
+        {
+          "type": "tap",
+          "x": 53,
+          "y": 317
+        },
+        {
+          "type": "tap",
+          "x": 160,
+          "y": 291
+        },
+        {
+          "type": "tap",
+          "x": 259,
+          "y": 282
+        },
+        {
+          "type": "tap",
+          "x": 372,
+          "y": 297
+        },
+        {
+          "type": "tap",
+          "x": 477,
+          "y": 324
+        }
+      ]
+    },
+    {
+      "name": "[GoW] Event Notification",
+      "enabled": true,
+      "condition": "present",
+      "image": "f75f7ac0.png",
+      "threshold": 0.99,
+      "region": null,
+      "cooldown": 1.0,
+      "cooldown_on": true,
+      "search": "location",
+      "location": [
+        504,
+        639,
+        33,
+        25
+      ],
+      "fuzz": 50,
+      "actions": [
+        {
+          "type": "tap",
+          "x": 446,
+          "y": 677
+        }
+      ]
+    },
+    {
+      "name": "[GoW] Event Friend Help",
+      "enabled": true,
+      "condition": "present",
+      "image": "6f0e38af.png",
+      "threshold": 0.99,
+      "region": null,
+      "cooldown": 1.0,
+      "cooldown_on": true,
+      "search": "location",
+      "location": [
+        225,
+        639,
+        39,
+        38
+      ],
+      "fuzz": 50,
+      "actions": [
+        {
+          "type": "tap",
+          "x": 144,
+          "y": 710
+        }
+      ]
+    },
+    {
+      "name": "[GoW] Event Friend Help Send",
+      "enabled": true,
+      "condition": "present",
+      "image": "a016115b.png",
+      "threshold": 0.99,
+      "region": null,
+      "cooldown": 1.0,
+      "cooldown_on": true,
+      "search": "location",
+      "location": [
+        364,
+        308,
+        113,
+        59
+      ],
+      "fuzz": 20,
+      "actions": [
+        {
+          "type": "tap_match"
+        }
+      ]
+    },
+    {
+      "name": "[GoW] Event Friend Help Reward",
+      "enabled": true,
+      "condition": "present",
+      "image": "d2c752fb.png",
+      "threshold": 0.99,
+      "region": null,
+      "cooldown": 0.5,
+      "cooldown_on": true,
+      "search": "location",
+      "location": [
+        190,
+        195,
+        171,
+        75
+      ],
+      "fuzz": 28,
+      "actions": [
+        {
+          "type": "tap",
+          "x": 266,
+          "y": 240
+        }
+      ]
+    },
+    {
+      "name": "[GoW] Event Friend Help Send Confirm",
+      "enabled": true,
+      "condition": "present",
+      "image": "68b31134.png",
+      "threshold": 0.99,
+      "region": null,
+      "cooldown": 1.0,
+      "cooldown_on": true,
+      "search": "location",
+      "location": [
+        129,
+        315,
+        286,
+        76
+      ],
+      "fuzz": 35,
+      "actions": [
+        {
+          "type": "tap",
+          "x": 391,
+          "y": 563
+        }
+      ]
+    },
+    {
+      "name": "[GoW] Event Friend Help Claim",
+      "enabled": true,
+      "condition": "present",
+      "image": "b091fb7a.png",
+      "threshold": 0.99,
+      "region": [
+        14,
+        182,
+        509,
+        545
+      ],
+      "cooldown": 1.0,
+      "cooldown_on": true,
+      "search": "area",
+      "location": [
+        367,
+        311,
+        108,
+        54
+      ],
+      "fuzz": 20,
+      "actions": [
+        {
+          "type": "tap_match"
+        }
+      ]
+    },
+    {
+      "name": "[GoW] Event Friend Help No Rewards",
+      "enabled": true,
+      "condition": "present",
+      "image": "3db0130a.png",
+      "threshold": 0.99,
+      "region": null,
+      "cooldown": 1.0,
+      "cooldown_on": true,
+      "search": "location",
+      "location": [
+        47,
+        434,
+        447,
+        74
+      ],
+      "fuzz": 36,
+      "actions": [
+        {
+          "type": "tap",
+          "x": 263,
+          "y": 886
+        }
+      ]
+    },
+    {
+      "name": "[GoW] Event Microphone",
+      "enabled": true,
+      "condition": "present",
+      "image": "0ba284d0.png",
+      "threshold": 0.99,
+      "region": null,
+      "cooldown": 1.0,
+      "cooldown_on": true,
+      "search": "location",
+      "location": [
+        447,
+        639,
+        41,
+        38
+      ],
+      "fuzz": 59,
+      "actions": [
+        {
+          "type": "tap",
+          "x": 381,
+          "y": 715
+        }
+      ]
+    },
+    {
+      "name": "[GoW] Event Microphone Go Back",
+      "enabled": true,
+      "condition": "present",
+      "image": "e1e08118.png",
+      "threshold": 0.99,
+      "region": null,
+      "cooldown": 1.0,
+      "cooldown_on": true,
+      "search": "location",
+      "location": [
+        224,
+        109,
+        95,
+        54
+      ],
+      "fuzz": 37,
+      "actions": [
+        {
+          "type": "tap",
+          "x": 266,
+          "y": 886
+        }
+      ]
+    },
+    {
+      "name": "[GoW] Event Friend Help Send Go Back",
+      "enabled": true,
+      "condition": "present",
+      "image": "ccca1feb.png",
+      "threshold": 0.99,
+      "region": null,
+      "cooldown": 1.0,
+      "cooldown_on": true,
+      "search": "location",
+      "location": [
+        310,
+        195,
+        164,
+        134
+      ],
+      "fuzz": 20,
+      "actions": [
+        {
+          "type": "tap",
+          "x": 261,
+          "y": 886
+        }
+      ]
+    },
+    {
+      "name": "[GoW] Event Go Back",
+      "enabled": true,
+      "condition": "present",
+      "image": "e9d17927.png",
+      "threshold": 0.99,
+      "region": null,
+      "cooldown": 1.0,
+      "cooldown_on": true,
+      "search": "location",
+      "location": [
+        43,
+        639,
+        452,
+        154
+      ],
+      "fuzz": 20,
+      "actions": [
+        {
+          "type": "tap",
+          "x": 261,
+          "y": 886
+        }
+      ]
+    },
+    {
+      "name": "[Stage-Select] Repeat Stage 45",
+      "enabled": true,
+      "condition": "present",
+      "image": "0267bf91.png",
+      "threshold": 0.96,
+      "region": [
+        164,
+        382,
+        214,
+        390
+      ],
+      "cooldown": 0.5,
+      "cooldown_on": true,
+      "search": "area",
+      "location": [
+        232,
+        594,
+        84,
+        44
+      ],
+      "fuzz": 10,
+      "actions": [
+        {
+          "type": "tap_match"
+        }
+      ]
+    },
+    {
+      "name": "[Stage-Select] Swipe to Repeat Stage",
+      "enabled": true,
+      "condition": "present",
+      "image": "5bc220f5.png",
+      "threshold": 0.8,
+      "region": null,
+      "cooldown": 0.5,
+      "cooldown_on": false,
+      "search": "location",
+      "location": [
+        218,
+        550,
+        98,
+        95
+      ],
+      "fuzz": 0,
+      "actions": [
+        {
+          "type": "swipe",
+          "x1": 246,
+          "y1": 283,
+          "x2": 267,
+          "y2": 766,
+          "ms": 300
+        },
+        {
+          "type": "swipe",
+          "x1": 246,
+          "y1": 283,
+          "x2": 267,
+          "y2": 766,
+          "ms": 300
+        },
+        {
+          "type": "swipe",
+          "x1": 246,
+          "y1": 283,
+          "x2": 267,
+          "y2": 766,
+          "ms": 300
+        }
+      ]
+    },
+    {
+      "name": "[Stage-Select] Skip Dialogue",
+      "enabled": true,
+      "condition": "present",
+      "image": "ca9514cf.png",
+      "threshold": 0.95,
+      "region": null,
+      "cooldown": 0.5,
+      "cooldown_on": false,
+      "search": "location",
+      "location": [
+        477,
+        595,
+        38,
+        42
+      ],
+      "fuzz": 5,
+      "actions": [
+        {
+          "type": "tap_match"
+        }
+      ]
+    },
+    {
+      "name": "[Stage-Select] Enter New Normal Stage",
+      "enabled": true,
+      "condition": "present",
+      "image": "33a11c62.png",
+      "threshold": 0.96,
+      "region": null,
+      "cooldown": 0.5,
+      "cooldown_on": false,
+      "search": "screen",
+      "location": [
+        183,
+        429,
+        45,
+        68
+      ],
+      "fuzz": 20,
+      "actions": [
+        {
+          "type": "tap_match"
+        }
+      ]
+    },
+    {
+      "name": "[Stage-Select] Enter New Boss Stage",
+      "enabled": true,
+      "condition": "present",
+      "image": "c08051c8.png",
+      "threshold": 0.96,
+      "region": null,
+      "cooldown": 0.5,
+      "cooldown_on": false,
+      "search": "screen",
+      "location": [
+        274,
+        407,
+        56,
+        59
+      ],
+      "fuzz": 30,
+      "actions": [
+        {
+          "type": "tap_match"
+        }
+      ]
+    },
+    {
+      "name": "[Stage-Select] Enter Next Stage",
+      "enabled": true,
+      "condition": "present",
+      "image": "35c3d46e.png",
+      "threshold": 0.96,
+      "region": null,
+      "cooldown": 0.5,
+      "cooldown_on": false,
+      "search": "screen",
+      "location": [
+        413,
+        244,
+        74,
+        90
+      ],
+      "fuzz": 30,
+      "actions": [
+        {
+          "type": "tap_match"
+        }
+      ]
+    },
+    {
+      "name": "[Stage-Select] Enter Area Unlock",
+      "enabled": true,
+      "condition": "present",
+      "image": "85ca9641.png",
+      "threshold": 0.96,
+      "region": null,
+      "cooldown": 0.5,
+      "cooldown_on": false,
+      "search": "screen",
+      "location": [
+        153,
+        398,
+        52,
+        82
+      ],
+      "fuzz": 30,
+      "actions": [
+        {
+          "type": "tap_match"
+        }
+      ]
+    },
+    {
+      "name": "[Stage-Select] Pay Area Unlock",
+      "enabled": true,
+      "condition": "present",
+      "image": "0630743b.png",
+      "threshold": 0.96,
+      "region": null,
+      "cooldown": 1.0,
+      "cooldown_on": true,
+      "search": "screen",
+      "location": [
+        172,
+        480,
+        62,
+        80
+      ],
+      "fuzz": 30,
+      "actions": [
+        {
+          "type": "tap_match"
+        }
+      ]
+    },
+    {
+      "name": "[Stage-Select] Confirm Pay Area Unlock",
+      "enabled": true,
+      "condition": "present",
+      "image": "31c5e4e4.png",
+      "threshold": 0.96,
+      "region": null,
+      "cooldown": 0.5,
+      "cooldown_on": true,
+      "search": "screen",
+      "location": [
+        147,
+        353,
+        238,
+        67
+      ],
+      "fuzz": 36,
+      "actions": [
+        {
+          "type": "tap",
+          "x": 391,
+          "y": 631
+        }
+      ]
+    },
+    {
+      "name": "[Stage-Select] No Tutorial",
+      "enabled": true,
+      "condition": "present",
+      "image": "c5488d87.png",
+      "threshold": 0.96,
+      "region": null,
+      "cooldown": 0.5,
+      "cooldown_on": true,
+      "search": "screen",
+      "location": [
+        62,
+        554,
+        59,
+        73
+      ],
+      "fuzz": 36,
+      "actions": [
+        {
+          "type": "tap",
+          "x": 148,
+          "y": 727
+        }
+      ]
+    },
+    {
+      "name": "[Stage-Select] No Tutorial 2",
+      "enabled": true,
+      "condition": "present",
+      "image": "c906abe2.png",
+      "threshold": 0.96,
+      "region": null,
+      "cooldown": 0.5,
+      "cooldown_on": true,
+      "search": "screen",
+      "location": [
+        62,
+        593,
+        58,
+        34
+      ],
+      "fuzz": 36,
+      "actions": [
+        {
+          "type": "tap",
+          "x": 148,
+          "y": 727
+        }
+      ]
+    },
+    {
+      "name": "[Stage-Select] No Review",
+      "enabled": true,
+      "condition": "present",
+      "image": "22c20fe5.png",
+      "threshold": 0.96,
+      "region": null,
+      "cooldown": 0.5,
+      "cooldown_on": true,
+      "search": "screen",
+      "location": [
+        116,
+        420,
+        57,
+        73
+      ],
+      "fuzz": 36,
+      "actions": [
+        {
+          "type": "tap",
+          "x": 143,
+          "y": 560
+        }
+      ]
+    },
+    {
+      "name": "[Stage-Select] Enter Stage",
+      "enabled": true,
+      "condition": "present",
+      "image": "2e4ee22e.png",
+      "threshold": 0.96,
+      "region": null,
+      "cooldown": 0.5,
+      "cooldown_on": true,
+      "search": "location",
+      "location": [
+        305,
+        666,
+        118,
+        53
+      ],
+      "fuzz": 34,
+      "actions": [
+        {
+          "type": "tap_match"
+        }
+      ]
+    },
+    {
+      "name": "[Battle-End] LV 10 Unlock",
+      "enabled": true,
+      "condition": "present",
+      "image": "56901059.png",
+      "threshold": 0.98,
+      "region": null,
+      "cooldown": 0.5,
+      "cooldown_on": false,
+      "search": "screen",
+      "location": [
+        327,
+        421,
+        177,
+        78
+      ],
+      "fuzz": 0,
+      "actions": [
+        {
+          "type": "tap_match"
+        }
+      ]
+    },
+    {
+      "name": "[Battle-End] LV 20 Unlock",
+      "enabled": true,
+      "condition": "present",
+      "image": "7a308cce.png",
+      "threshold": 0.99,
+      "region": null,
+      "cooldown": 0.5,
+      "cooldown_on": false,
+      "search": "screen",
+      "location": [
+        331,
+        308,
+        176,
+        81
+      ],
+      "fuzz": 0,
+      "actions": [
+        {
+          "type": "tap_match"
+        }
+      ]
+    },
+    {
+      "name": "[Battle-End] LV 30 Unlock",
+      "enabled": true,
+      "condition": "present",
+      "image": "d5d7890f.png",
+      "threshold": 0.99,
+      "region": null,
+      "cooldown": 0.5,
+      "cooldown_on": false,
+      "search": "screen",
+      "location": [
+        336,
+        531,
+        163,
+        67
+      ],
+      "fuzz": 0,
+      "actions": [
+        {
+          "type": "tap_match"
+        }
+      ]
+    },
+    {
+      "name": "[Battle-End] LV 40 Unlock",
+      "enabled": true,
+      "condition": "present",
+      "image": "18ea4ea4.png",
+      "threshold": 0.97,
+      "region": null,
+      "cooldown": 0.5,
+      "cooldown_on": false,
+      "search": "screen",
+      "location": [
+        337,
+        533,
+        162,
+        66
+      ],
+      "fuzz": 0,
+      "actions": [
+        {
+          "type": "tap_match"
+        }
+      ]
+    },
+    {
+      "name": "[Battle-End] Level Unlock Y Money",
+      "enabled": true,
+      "condition": "present",
+      "image": "aae4ac40.png",
+      "threshold": 0.96,
+      "region": null,
+      "cooldown": 0.5,
+      "cooldown_on": false,
+      "search": "location",
+      "location": [
+        134,
+        432,
+        70,
+        64
+      ],
+      "fuzz": 20,
+      "actions": [
+        {
+          "type": "tap",
+          "x": 387,
+          "y": 610
+        }
+      ]
+    },
+    {
+      "name": "[Battle-End] End Battle",
+      "enabled": true,
+      "condition": "present",
+      "image": "3b68f772.png",
+      "threshold": 0.96,
+      "region": null,
+      "cooldown": 0.5,
+      "cooldown_on": false,
+      "search": "location",
+      "location": [
+        215,
+        654,
+        112,
+        53
+      ],
+      "fuzz": 25,
+      "actions": [
+        {
+          "type": "tap_match"
+        }
+      ]
+    },
+    {
+      "name": "[Battle-End] End Battle 2",
+      "enabled": true,
+      "condition": "present",
+      "image": "8bb8e07b.png",
+      "threshold": 0.96,
+      "region": null,
+      "cooldown": 0.5,
+      "cooldown_on": false,
+      "search": "location",
+      "location": [
+        232,
+        649,
+        71,
+        62
+      ],
+      "fuzz": 25,
+      "actions": [
+        {
+          "type": "tap_match"
+        }
+      ]
+    },
+    {
+      "name": "[App-Startup] Open App",
+      "enabled": true,
+      "condition": "present",
+      "image": "5745feb5.png",
+      "threshold": 0.99,
+      "region": null,
+      "cooldown": 0.0,
+      "cooldown_on": false,
+      "search": "location",
+      "location": [
+        236,
+        633,
+        70,
+        27
+      ],
+      "fuzz": 0,
+      "actions": [
+        {
+          "type": "tap",
+          "x": 270,
+          "y": 594
+        }
+      ]
+    },
+    {
+      "name": "[App-Startup] Start Menu",
+      "enabled": true,
+      "condition": "present",
+      "image": "c73493d2.png",
+      "threshold": 0.96,
+      "region": [
+        89,
+        170,
+        373,
+        252
+      ],
+      "cooldown": 0.5,
+      "cooldown_on": false,
+      "search": "location",
+      "location": [
+        116,
+        215,
+        311,
+        164
+      ],
+      "fuzz": 0,
+      "actions": [
+        {
+          "type": "tap_match"
+        },
+        {
+          "type": "wait",
+          "seconds": 0.3
+        },
+        {
+          "type": "tap_match"
+        },
+        {
+          "type": "wait",
+          "seconds": 0.3
+        },
+        {
+          "type": "tap_match"
+        },
+        {
+          "type": "wait",
+          "seconds": 0.3
+        },
+        {
+          "type": "tap_match"
+        },
+        {
+          "type": "wait",
+          "seconds": 0.3
+        },
+        {
+          "type": "tap_match"
+        },
+        {
+          "type": "wait",
+          "seconds": 0.3
+        },
+        {
+          "type": "tap_match"
+        },
+        {
+          "type": "wait",
+          "seconds": 0.3
+        },
+        {
+          "type": "tap_match"
+        }
+      ]
+    },
+    {
+      "name": "[App-Startup] Press Home Screen Start",
+      "enabled": true,
+      "condition": "present",
+      "image": "ea1aea0a.png",
+      "threshold": 0.98,
+      "region": null,
+      "cooldown": 0.0,
+      "cooldown_on": false,
+      "search": "location",
+      "location": [
+        137,
+        817,
+        79,
+        47
+      ],
+      "fuzz": 0,
+      "actions": [
+        {
+          "type": "tap_match"
+        }
+      ]
+    },
+    {
+      "name": "[App-Startup] Enter Profile",
+      "enabled": true,
+      "condition": "present",
+      "image": "e842a4d0.png",
+      "threshold": 0.92,
+      "region": null,
+      "cooldown": 0.0,
+      "cooldown_on": false,
+      "search": "location",
+      "location": [
+        63,
+        249,
+        159,
+        109
+      ],
+      "fuzz": 25,
+      "actions": [
+        {
+          "type": "tap",
+          "x": 387,
+          "y": 878
+        }
+      ]
+    },
+    {
+      "name": "[App-Startup] News Click Don' t Show",
+      "enabled": true,
+      "condition": "present",
+      "image": "f1504ee9.png",
+      "threshold": 0.99,
+      "region": null,
+      "cooldown": 0.5,
+      "cooldown_on": true,
+      "search": "location",
+      "location": [
+        243,
+        737,
+        275,
+        69
+      ],
+      "fuzz": 10,
+      "actions": [
+        {
+          "type": "tap",
+          "x": 275,
+          "y": 772
+        }
+      ]
+    },
+    {
+      "name": "[App-Startup] News Click Exit",
+      "enabled": true,
+      "condition": "present",
+      "image": "a469a5df.png",
+      "threshold": 0.99,
+      "region": null,
+      "cooldown": 0.5,
+      "cooldown_on": true,
+      "search": "location",
+      "location": [
+        247,
+        741,
+        60,
+        58
+      ],
+      "fuzz": 25,
+      "actions": [
+        {
+          "type": "tap",
+          "x": 265,
+          "y": 888
+        }
+      ]
+    },
+    {
+      "name": "[App-Startup] Daily Stamp OK",
+      "enabled": true,
+      "condition": "present",
+      "image": "4d7f4c4a.png",
+      "threshold": 0.99,
+      "region": null,
+      "cooldown": 1.0,
+      "cooldown_on": true,
+      "search": "screen",
+      "location": null,
+      "fuzz": 0,
+      "actions": [
+        {
+          "type": "tap_match"
+        }
+      ]
+    },
+    {
+      "name": "[App-Startup] Daily Stamp OK 2",
+      "enabled": true,
+      "condition": "present",
+      "image": "7c1a652d.png",
+      "threshold": 0.99,
+      "region": null,
+      "cooldown": 1.0,
+      "cooldown_on": true,
+      "search": "screen",
+      "location": null,
+      "fuzz": 10,
+      "actions": [
+        {
+          "type": "tap_match"
+        }
+      ]
+    },
+    {
+      "name": "[Misc] Connection Error",
+      "enabled": true,
+      "condition": "present",
+      "image": "2a6a6af3.png",
+      "threshold": 0.96,
+      "region": null,
+      "cooldown": 0.5,
+      "cooldown_on": false,
+      "search": "location",
+      "location": [
+        105,
+        405,
+        329,
+        67
+      ],
+      "fuzz": 35,
+      "actions": [
+        {
+          "type": "tap",
+          "x": 392,
+          "y": 560
+        }
+      ]
+    },
+    {
+      "name": "[Misc] Back Out ScoTa",
+      "enabled": true,
+      "condition": "present",
+      "image": "110987c7.png",
+      "threshold": 0.96,
+      "region": null,
+      "cooldown": 0.5,
+      "cooldown_on": false,
+      "search": "location",
+      "location": [
+        158,
+        177,
+        215,
+        62
+      ],
+      "fuzz": 35,
+      "actions": [
+        {
+          "type": "tap",
+          "x": 260,
+          "y": 772
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "name": "Send Lives",
+  "backend": "adb",
+  "interval": 0.0,
+  "max_runs": 0,
+  "max_seconds": 0.0,
+  "freeze_on": false,
+  "freeze_interval": 1.0,
+  "freeze_checks": 60,
+  "events": [
+    {
+      "name": "Send Life",
+      "enabled": true,
+      "condition": "present",
+      "image": "36df75d9.png",
+      "threshold": 0.96,
+      "region": [
+        13,
+        184,
+        514,
+        544
+      ],
+      "cooldown": 1.0,
+      "cooldown_on": true,
+      "search": "area",
+      "location": [
+        390,
+        315,
+        65,
+        52
+      ],
+      "fuzz": 0,
+      "actions": [
+        {
+          "type": "tap_match"
+        }
+      ]
+    },
+    {
+      "name": "Red Button",
+      "enabled": true,
+      "condition": "present",
+      "image": "4576b90e.png",
+      "threshold": 0.96,
+      "region": null,
+      "cooldown": 0.5,
+      "cooldown_on": true,
+      "search": "location",
+      "location": [
+        187,
+        859,
+        65,
+        67
+      ],
+      "fuzz": 0,
+      "actions": [
+        {
+          "type": "tap_match"
+        }
+      ]
+    },
+    {
+      "name": "Score Attack Button",
+      "enabled": true,
+      "condition": "present",
+      "image": "51e5411b.png",
+      "threshold": 0.96,
+      "region": null,
+      "cooldown": 0.5,
+      "cooldown_on": true,
+      "search": "location",
+      "location": [
+        351,
+        478,
+        134,
+        139
+      ],
+      "fuzz": 0,
+      "actions": [
+        {
+          "type": "tap_match"
+        }
+      ]
+    },
+    {
+      "name": "Skip Dialogue",
+      "enabled": true,
+      "condition": "present",
+      "image": "8cf3292e.png",
+      "threshold": 0.95,
+      "region": null,
+      "cooldown": 0.5,
+      "cooldown_on": false,
+      "search": "location",
+      "location": [
+        477,
+        595,
+        38,
+        42
+      ],
+      "fuzz": 0,
+      "actions": [
+        {
+          "type": "tap_match"
+        }
+      ]
+    },
+    {
+      "name": "Friends Tab",
+      "enabled": true,
+      "condition": "present",
+      "image": "efb8132b.png",
+      "threshold": 0.97,
+      "region": null,
+      "cooldown": 0.5,
+      "cooldown_on": true,
+      "search": "location",
+      "location": [
+        224,
+        206,
+        92,
+        58
+      ],
+      "fuzz": 0,
+      "actions": [
+        {
+          "type": "tap_match"
+        }
+      ]
+    },
+    {
+      "name": "Message OK",
+      "enabled": true,
+      "condition": "present",
+      "image": "54f60024.png",
+      "threshold": 0.96,
+      "region": null,
+      "cooldown": 0.5,
+      "cooldown_on": true,
+      "search": "location",
+      "location": [
+        206,
+        532,
+        133,
+        63
+      ],
+      "fuzz": 0,
+      "actions": [
+        {
+          "type": "tap_match"
+        }
+      ]
+    },
+    {
+      "name": "Scroll Down",
+      "enabled": true,
+      "condition": "present",
+      "image": "77c3961c.png",
+      "threshold": 0.8,
+      "region": null,
+      "cooldown": 0.5,
+      "cooldown_on": false,
+      "search": "location",
+      "location": [
+        376,
+        300,
+        97,
+        410
+      ],
+      "fuzz": 0,
+      "actions": [
+        {
+          "type": "swipe",
+          "x1": 272,
+          "y1": 557,
+          "x2": 272,
+          "y2": 456,
+          "ms": 800,
+          "arc": 0
+        }
+      ]
+    }
+  ]
+}

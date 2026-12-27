@@ -1,0 +1,81 @@
+{
+  "name": "Buy Lives",
+  "backend": "adb",
+  "interval": 0.0,
+  "max_runs": 0,
+  "max_seconds": 0.0,
+  "freeze_on": true,
+  "freeze_interval": 1.0,
+  "freeze_checks": 30,
+  "events": [
+    {
+      "name": "Lives Plus Button",
+      "enabled": true,
+      "condition": "present",
+      "image": "c5a87cf6.png",
+      "threshold": 0.98,
+      "region": null,
+      "cooldown": 0.5,
+      "cooldown_on": false,
+      "search": "location",
+      "location": [
+        135,
+        19,
+        38,
+        41
+      ],
+      "fuzz": 0,
+      "actions": [
+        {
+          "type": "tap_match"
+        }
+      ]
+    },
+    {
+      "name": "Click 50 Lives",
+      "enabled": true,
+      "condition": "present",
+      "image": "1a03f553.png",
+      "threshold": 0.99,
+      "region": null,
+      "cooldown": 0.5,
+      "cooldown_on": false,
+      "search": "location",
+      "location": [
+        294,
+        615,
+        167,
+        75
+      ],
+      "fuzz": 0,
+      "actions": [
+        {
+          "type": "tap_match"
+        }
+      ]
+    },
+    {
+      "name": "Spend Y Money",
+      "enabled": true,
+      "condition": "present",
+      "image": "b1f269af.png",
+      "threshold": 0.96,
+      "region": null,
+      "cooldown": 0.5,
+      "cooldown_on": false,
+      "search": "location",
+      "location": [
+        288,
+        561,
+        209,
+        105
+      ],
+      "fuzz": 0,
+      "actions": [
+        {
+          "type": "tap_match"
+        }
+      ]
+    }
+  ]
+}
